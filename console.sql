@@ -141,6 +141,5 @@ from cuentaspacientes
 -- where id = 638179
 ;
 
-select *
-from pacientes
+select VERSION()
 ;
